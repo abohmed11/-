@@ -1,0 +1,6 @@
+{
+  "name": "مستقبل الديكور | Mostakbal El-Decor",
+  "description": "شركة تشطيبات وديكورات داخلية متكاملة — توريد وتركيب أو إشراف هندسي بالنسبة للشقق والفلل والمساحات التجارية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

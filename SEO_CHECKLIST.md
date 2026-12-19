@@ -7,9 +7,9 @@
 - `src/data/siteConfig.ts`
 
 عدّل القيم التالية:
-- `contact.phoneDisplay` و `contact.phoneHref` (رقم الهاتف الحقيقي بصيغة دولية).
-- `contact.whatsappNumber` (رقم الواتساب بصيغة دولية مثل `2010XXXXXXXX` بدون علامة `+` أو مسافات).
-- `contact.email` و `contact.officeNote` و `contact.workingHours`.
+- `contact.phoneDisplay` و `contact.phoneHref` (تم ضبطه على `+20 111 146 1441`).
+- `contact.whatsappNumber` (تم ضبطه على `201111461441`).
+- `social.facebook` (تم ربط صفحة فيسبوك الرسمية).
 - `serviceAreas` (المدن والأحياء الفعلية التي تستهدفها، مثل: التجمع الخامس، الشيخ زايد، أكتوبر، العاصمة الإدارية، المعادي...).
 - `canonicalUrl` (رابط الدومين النهائي بعد ربطه).
 

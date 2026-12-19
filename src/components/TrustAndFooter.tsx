@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
-import { Clock, Mail, MapPin, MessageCircle, Minus, Phone, Plus } from 'lucide-react';
+import { Facebook, MessageCircle, Minus, Phone, Plus } from 'lucide-react';
 import { FAQ_ITEMS } from '../data/processAndFaqData';
 import { buildWhatsAppUrl, SITE_CONFIG } from '../data/siteConfig';
 
@@ -151,6 +151,16 @@ export function TrustAndFooter() {
                   {SITE_CONFIG.contact.phoneDisplay}
                 </span>
               </a>
+
+              <a
+                href={SITE_CONFIG.social.facebook}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 text-sm font-medium border border-white/30 text-[#F7F5F0] hover:border-[#D9BC79] hover:text-[#D9BC79] transition-colors whitespace-nowrap shrink-0"
+              >
+                <Facebook className="w-4 h-4" aria-hidden="true" />
+                <span>فيسبوك</span>
+              </a>
             </div>
           </div>
 
@@ -179,10 +189,10 @@ export function TrustAndFooter() {
               </ul>
             </div>
 
-            <div className="md:col-span-4 space-y-3 text-[#F7F5F0]/80">
+            <div className="md:col-span-4 space-y-3.5 text-[#F7F5F0]/80">
               <p className="font-display text-sm font-bold text-[#D9BC79] mb-4">بيانات التواصل</p>
-              <p className="flex items-start gap-2.5">
-                <Phone className="w-4 h-4 text-[#C6A355] shrink-0 mt-1" aria-hidden="true" />
+              <p className="flex items-center gap-2.5">
+                <Phone className="w-4 h-4 text-[#C6A355] shrink-0" aria-hidden="true" />
                 <a
                   href={SITE_CONFIG.contact.phoneHref}
                   dir="ltr"
@@ -191,23 +201,16 @@ export function TrustAndFooter() {
                   {SITE_CONFIG.contact.phoneDisplay}
                 </a>
               </p>
-              <p className="flex items-start gap-2.5">
-                <Mail className="w-4 h-4 text-[#C6A355] shrink-0 mt-1" aria-hidden="true" />
+              <p className="flex items-center gap-2.5">
+                <Facebook className="w-4 h-4 text-[#C6A355] shrink-0" aria-hidden="true" />
                 <a
-                  href={`mailto:${SITE_CONFIG.contact.email}`}
-                  dir="ltr"
-                  className="hover:text-[#D9BC79] transition-colors break-all"
+                  href={SITE_CONFIG.social.facebook}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-[#D9BC79] transition-colors"
                 >
-                  {SITE_CONFIG.contact.email}
+                  {SITE_CONFIG.social.facebookLabel}
                 </a>
-              </p>
-              <p className="flex items-start gap-2.5">
-                <MapPin className="w-4 h-4 text-[#C6A355] shrink-0 mt-1" aria-hidden="true" />
-                <span>{SITE_CONFIG.contact.officeNote}</span>
-              </p>
-              <p className="flex items-start gap-2.5">
-                <Clock className="w-4 h-4 text-[#C6A355] shrink-0 mt-1" aria-hidden="true" />
-                <span>{SITE_CONFIG.contact.workingHours}</span>
               </p>
             </div>
           </div>

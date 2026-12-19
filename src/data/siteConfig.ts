@@ -9,16 +9,12 @@ export const SITE_CONFIG = {
   tagline: 'توريد وتركيب — أو إشراف بالنسبة',
   canonicalUrl: 'https://mostakbal-eldecor.example.com', // TODO: استبدل بالنطاق الفعلي
 
-  // TODO: استبدل بيانات التواصل التالية بالبيانات الفعلية قبل النشر
   contact: {
-    phoneDisplay: '+20 100 000 0000',
-    phoneHref: 'tel:+201000000000',
-    whatsappNumber: '201000000000', // بصيغة دولية بدون علامة + أو مسافات
+    phoneDisplay: '+20 111 146 1441',
+    phoneHref: 'tel:+201111461441',
+    whatsappNumber: '201111461441', // بصيغة دولية بدون علامة + أو مسافات
     whatsappDefaultMessage:
       'مرحباً مستقبل الديكور، أود حجز معاينة والاستفسار عن تشطيب وحدتي (توريد وتركيب / إشراف بالنسبة).',
-    email: 'info@mostakbal-eldecor.example.com',
-    workingHours: 'السبت – الخميس · 10:00 صباحاً – 8:00 مساءً',
-    officeNote: 'القاهرة الكبرى · معاينات ميدانية للفلل والشقق والمحلات التجارية',
   },
 
   // TODO: عدّل أو أضف المناطق والمدن المستهدفة لتعزيز السيو المحلي (Local SEO)
@@ -34,8 +30,8 @@ export const SITE_CONFIG = {
   ],
 
   social: {
-    facebook: '#contact',
-    instagram: '#contact',
+    facebook: 'https://www.facebook.com/share/192WJfz5bT/',
+    facebookLabel: 'صفحة مستقبل الديكور على فيسبوك',
   },
 
   developerCredit: 'تم التصميم والتطوير بعناية معمارية لـ مستقبل الديكور',
